@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SehatPrime — Konsultasi Dokter Online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container">
+      <a href="#" class="logo">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        SehatPrime
+      </a>
+      <button class="nav-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav">
+        <ul>
+          <li><a href="#hero">Beranda</a></li>
+          <li><a href="#layanan">Layanan</a></li>
+          <li><a href="#dokter">Dokter</a></li>
+          <li><a href="#testimoni">Testimoni</a></li>
+          <li><a href="#tentang">Tentang</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="hero-bg"></div>
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-badge">Konsultasi Online 24/7</span>
+        <h1>Kesehatan Anda,<br><span class="text-accent">Prioritas Kami</span></h1>
+        <p>Booking dokter spesialis langsung dari rumah. Konsultasi via video call, aman, nyaman, dan terpercaya.</p>
+        <div class="hero-actions">
+          <a href="#dokter" class="btn btn-primary">Booking Sekarang</a>
+          <a href="#layanan" class="btn btn-outline">Lihat Layanan</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-num">500+</span>
+            <span class="hero-stat-label">Dokter Tersedia</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">10k+</span>
+            <span class="hero-stat-label">Pasien Terdaftar</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">98%</span>
+            <span class="hero-stat-label">Kepuasan Pasien</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-illustration">
+          <div class="float-circle c1"></div>
+          <div class="float-circle c2"></div>
+          <div class="float-circle c3"></div>
+          <div class="hero-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-2.5 2-5 2-5"/><path d="M3 9s1-3 4-3c3 0 4 3 7 3s4-3 7-3 2 3 2 3"/><path d="M12 6v12"/><path d="M8 12h8"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="layanan" class="layanan">
+    <div class="container">
+      <div class="section-label">Layanan</div>
+      <h2 class="section-title">Kenapa Memilih SehatPrime</h2>
+      <div class="layanan-grid">
+        <div class="layanan-card">
+          <div class="layanan-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3>Video Call HD</h3>
+          <p>Konsultasi face-to-face dengan dokter melalui panggilan video berkualitas tinggi.</p>
+        </div>
+        <div class="layanan-card">
+          <div class="layanan-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3>Dokter Terpercaya</h3>
+          <p>Semua dokter terverifikasi dan berpengalaman minimal 5 tahun di bidangnya.</p>
+        </div>
+        <div class="layanan-card">
+          <div class="layanan-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+          <h3>Tanpa Antrian</h3>
+          <p>Booking jadwal sesuai keinginan Anda, tanpa perlu menunggu lama.</p>
+        </div>
+        <div class="layanan-card">
+          <div class="layanan-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="M6 6h12"/><path d="M12 22v-4"/><path d="M6 18h12"/><path d="M2 12h4"/><path d="M18 12h4"/><path d="M4.93 4.93l2.83 2.83"/><path d="M16.24 16.24l2.83 2.83"/><path d="M4.93 19.07l2.83-2.83"/><path d="M16.24 7.76l2.83-2.83"/></svg>
+          </div>
+          <h3>Resep Online</h3>
+          <p>Resep obat dikirim langsung ke apotek terdekat setelah konsultasi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="dokter" class="dokter">
+    <div class="container">
+      <div class="section-label">Tim Dokter</div>
+      <h2 class="section-title">Dokter Spesialis Kami</h2>
+      <div class="dokter-filter">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="umum">Umum</button>
+        <button class="filter-btn" data-filter="anak">Anak</button>
+        <button class="filter-btn" data-filter="jantung">Jantung</button>
+        <button class="filter-btn" data-filter="kulit">Kulit</button>
+        <button class="filter-btn" data-filter="saraf">Saraf</button>
+      </div>
+      <div class="dokter-grid" id="dokter-grid"></div>
+    </div>
+  </section>
+
+  <section id="booking" class="booking">
+    <div class="container">
+      <div class="section-label">Booking</div>
+      <h2 class="section-title">Booking Konsultasi</h2>
+      <form id="booking-form" class="booking-form">
+        <div class="booking-form-inner">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="book-nama">Nama Lengkap</label>
+              <input type="text" id="book-nama" required placeholder="Masukkan nama Anda">
+            </div>
+            <div class="form-group">
+              <label for="book-hp">No. Telepon</label>
+              <input type="tel" id="book-hp" required placeholder="08xxxxxxxxxx">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="book-dokter">Pilih Dokter</label>
+              <select id="book-dokter" required>
+                <option value="">— Pilih Dokter —</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="book-spesialis">Spesialis</label>
+              <input type="text" id="book-spesialis" readonly placeholder="Spesialis akan terisi otomatis">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="book-tanggal">Tanggal</label>
+              <input type="date" id="book-tanggal" required>
+            </div>
+            <div class="form-group">
+              <label for="book-jam">Jam</label>
+              <select id="book-jam" required>
+                <option value="">— Pilih Jam —</option>
+                <option value="08:00">08:00 - 09:00</option>
+                <option value="09:00">09:00 - 10:00</option>
+                <option value="10:00">10:00 - 11:00</option>
+                <option value="11:00">11:00 - 12:00</option>
+                <option value="13:00">13:00 - 14:00</option>
+                <option value="14:00">14:00 - 15:00</option>
+                <option value="15:00">15:00 - 16:00</option>
+                <option value="16:00">16:00 - 17:00</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="book-keluhan">Keluhan</label>
+            <textarea id="book-keluhan" rows="4" required placeholder="Jelaskan keluhan Anda secara singkat"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Booking Konsultasi</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section id="testimoni" class="testimoni">
+    <div class="container">
+      <div class="section-label">Testimoni</div>
+      <h2 class="section-title">Apa Kata Pasien</h2>
+      <div class="testimoni-slider" id="testimoni-slider">
+        <div class="testimoni-track" id="testimoni-track"></div>
+      </div>
+      <div class="testimoni-nav">
+        <button class="testimoni-btn" id="testimoni-prev">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button class="testimoni-btn" id="testimoni-next">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section id="tentang" class="tentang">
+    <div class="container">
+      <div class="tentang-content">
+        <div class="tentang-text">
+          <div class="section-label">Tentang</div>
+          <h2 class="section-title" style="text-align:left">Platform Kesehatan<br>Digital Terdepan</h2>
+          <p>SehatPrime adalah platform telemedicine yang menghubungkan pasien dengan dokter spesialis secara online. Kami berkomitmen memberikan layanan kesehatan yang mudah, cepat, dan terjangkau untuk seluruh masyarakat Indonesia.</p>
+          <p>Didirikan oleh tenaga medis profesional, SehatPrime telah melayani ribuan pasien dan bekerja sama dengan ratusan dokter dari berbagai spesialisasi.</p>
+          <div class="tentang-cols">
+            <div>
+              <span class="tentang-num">12+</span>
+              <span class="tentang-label">Kota Tersedia</span>
+            </div>
+            <div>
+              <span class="tentang-num">50+</span>
+              <span class="tentang-label">Rumah Sakit Mitra</span>
+            </div>
+          </div>
+        </div>
+        <div class="tentang-visual">
+          <div class="tentang-card">
+            <div class="tentang-card-header">
+              <div class="tentang-card-dot"></div>
+              <div class="tentang-card-dot"></div>
+              <div class="tentang-card-dot"></div>
+            </div>
+            <div class="tentang-card-body">
+              <div class="tc-row"><span class="tc-label">Nama</span><span class="tc-value">dr. Andi Pratama</span></div>
+              <div class="tc-row"><span class="tc-label">Spesialis</span><span class="tc-value">Jantung</span></div>
+              <div class="tc-row"><span class="tc-label">Status</span><span class="tc-value tc-available">Tersedia</span></div>
+              <div class="tc-row"><span class="tc-label">Pasien</span><span class="tc-value">1.230+</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            SehatPrime
+          </a>
+          <p>Platform telemedicine terpercaya untuk konsultasi dokter online.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Layanan</h4>
+          <ul>
+            <li><a href="#">Konsultasi Umum</a></li>
+            <li><a href="#">Konsultasi Spesialis</a></li>
+            <li><a href="#">Resep Online</a></li>
+            <li><a href="#">Cek Kesehatan</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Perusahaan</h4>
+          <ul>
+            <li><a href="#">Tentang</a></li>
+            <li><a href="#">Karir</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Kebijakan Privasi</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Kontak</h4>
+          <ul>
+            <li><a href="tel:+6212345678">(021) 1234-5678</a></li>
+            <li><a href="mailto:halo@sehatprime.id">halo@sehatprime.id</a></li>
+            <li>Jakarta Selatan, Indonesia</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 SehatPrime. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modal-close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="modal-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      </div>
+      <h3>Booking Berhasil!</h3>
+      <p>Konsultasi Anda telah dijadwalkan. Kami akan mengirimkan detailnya via WhatsApp.</p>
+      <button class="btn btn-primary" id="modal-ok">Tutup</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
